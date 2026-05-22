@@ -1,0 +1,275 @@
+{
+  "weapons": [
+    {
+      "id": "bat",
+      "name": "Bat",
+      "pattern": "bat",
+      "projectileSpeed": 0,
+      "projectileRadius": 84,
+      "projectileLifetime": 0.16,
+      "baseDamage": 2,
+      "damagePerUpgrade": 1,
+      "baseCooldown": 0.78,
+      "cooldownReductionPerUpgrade": 0.018
+    },
+    {
+      "id": "taser",
+      "name": "Taser",
+      "pattern": "taser",
+      "projectileSpeed": 0,
+      "projectileRadius": 62,
+      "projectileLifetime": 0.22,
+      "baseDamage": 1,
+      "damagePerUpgrade": 1,
+      "baseCooldown": 1.15,
+      "cooldownReductionPerUpgrade": 0.02
+    },
+    {
+      "id": "shotgun",
+      "name": "Shotgun",
+      "pattern": "shotgun",
+      "projectileSpeed": 560,
+      "projectileRadius": 5,
+      "projectileLifetime": 1.0,
+      "baseDamage": 1,
+      "damagePerUpgrade": 1,
+      "baseCooldown": 0.95,
+      "cooldownReductionPerUpgrade": 0.025
+    },
+    {
+      "id": "blaster",
+      "name": "Blaster",
+      "pattern": "single",
+      "projectileSpeed": 610,
+      "projectileRadius": 6,
+      "projectileLifetime": 0.95,
+      "baseDamage": 2,
+      "damagePerUpgrade": 1,
+      "baseCooldown": 0.72,
+      "cooldownReductionPerUpgrade": 0.018
+    },
+    {
+      "id": "knife_fan",
+      "name": "Knife Fan",
+      "pattern": "knifeFan",
+      "projectileSpeed": 620,
+      "projectileRadius": 4,
+      "projectileLifetime": 0.72,
+      "baseDamage": 1,
+      "damagePerUpgrade": 1,
+      "baseCooldown": 1.05,
+      "cooldownReductionPerUpgrade": 0.02
+    },
+    {
+      "id": "molotov",
+      "name": "Molotov",
+      "pattern": "molotov",
+      "projectileSpeed": 0,
+      "projectileRadius": 58,
+      "projectileLifetime": 0.45,
+      "baseDamage": 1,
+      "damagePerUpgrade": 1,
+      "baseCooldown": 0.7,
+      "cooldownReductionPerUpgrade": 0.013
+    },
+    {
+      "id": "nunchucks",
+      "name": "Nunchucks",
+      "pattern": "nunchucks",
+      "projectileSpeed": 0,
+      "projectileRadius": 24,
+      "projectileLifetime": 0.18,
+      "baseDamage": 1,
+      "damagePerUpgrade": 1,
+      "baseCooldown": 0.38,
+      "cooldownReductionPerUpgrade": 0.008
+    },
+    {
+      "id": "rpg",
+      "name": "RPG",
+      "pattern": "single",
+      "projectileSpeed": 360,
+      "projectileRadius": 12,
+      "projectileLifetime": 1.25,
+      "baseDamage": 4,
+      "damagePerUpgrade": 2,
+      "baseCooldown": 1.35,
+      "cooldownReductionPerUpgrade": 0.025
+    }
+  ],
+  "enemyArchetypes": [
+    {
+      "id": "drifter",
+      "name": "Drifter",
+      "radius": 18,
+      "baseHealth": 1,
+      "healthScalePerMinute": 0,
+      "baseSpeed": 66,
+      "speedScalePerMinute": 5,
+      "baseContactDamage": 8,
+      "damageScalePerMinute": 1,
+      "experienceValue": 1
+    },
+    {
+      "id": "crawler",
+      "name": "Crawler",
+      "radius": 23,
+      "baseHealth": 8,
+      "healthScalePerMinute": 4,
+      "baseSpeed": 32,
+      "speedScalePerMinute": 3,
+      "baseContactDamage": 10,
+      "damageScalePerMinute": 1,
+      "experienceValue": 2
+    },
+    {
+      "id": "brute",
+      "name": "Brute",
+      "radius": 26,
+      "baseHealth": 14,
+      "healthScalePerMinute": 6,
+      "baseSpeed": 44,
+      "speedScalePerMinute": 3,
+      "baseContactDamage": 12,
+      "damageScalePerMinute": 2,
+      "experienceValue": 2
+    },
+    {
+      "id": "sprinter",
+      "name": "Sprinter",
+      "radius": 15,
+      "baseHealth": 6,
+      "healthScalePerMinute": 2,
+      "baseSpeed": 112,
+      "speedScalePerMinute": 8,
+      "baseContactDamage": 9,
+      "damageScalePerMinute": 1,
+      "experienceValue": 1
+    },
+    {
+      "id": "splitter",
+      "name": "Splitter",
+      "radius": 20,
+      "baseHealth": 10,
+      "healthScalePerMinute": 4,
+      "baseSpeed": 58,
+      "speedScalePerMinute": 4,
+      "baseContactDamage": 9,
+      "damageScalePerMinute": 1,
+      "experienceValue": 2
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "radius": 14,
+      "baseHealth": 1,
+      "healthScalePerMinute": 0,
+      "baseSpeed": 86,
+      "speedScalePerMinute": 7,
+      "baseContactDamage": 6,
+      "damageScalePerMinute": 1,
+      "experienceValue": 1
+    },
+    {
+      "id": "spitter",
+      "name": "Spitter",
+      "radius": 17,
+      "baseHealth": 8,
+      "healthScalePerMinute": 4,
+      "baseSpeed": 52,
+      "speedScalePerMinute": 3,
+      "baseContactDamage": 7,
+      "damageScalePerMinute": 1,
+      "experienceValue": 2
+    },
+    {
+      "id": "warden",
+      "name": "Warden",
+      "radius": 34,
+      "baseHealth": 240,
+      "healthScalePerMinute": 80,
+      "baseSpeed": 34,
+      "speedScalePerMinute": 2,
+      "baseContactDamage": 18,
+      "damageScalePerMinute": 3,
+      "experienceValue": 60
+    }
+  ],
+  "upgrades": [
+    {
+      "kind": "purpleHeart",
+      "name": "Purple Heart",
+      "description": "+20 max health"
+    },
+    {
+      "kind": "energyDrink",
+      "name": "Energy Drink",
+      "description": "All weapons fire faster"
+    },
+    {
+      "kind": "wings",
+      "name": "Wings",
+      "description": "Move faster"
+    },
+    {
+      "kind": "projectileCount",
+      "name": "Extra Projectiles",
+      "description": "More projectiles and weapon strikes"
+    },
+    {
+      "kind": "area",
+      "name": "Area",
+      "description": "Weapon areas grow"
+    },
+    {
+      "kind": "experienceGain",
+      "name": "XP Gain",
+      "description": "Gain more XP"
+    },
+    {
+      "kind": "armor",
+      "name": "Armor",
+      "description": "Take less damage"
+    },
+    {
+      "kind": "magnet",
+      "name": "Magnet",
+      "description": "Pickups pull from farther away"
+    },
+    {
+      "kind": "shotgun",
+      "name": "Shotgun",
+      "description": "Unlocks a three-shot side weapon"
+    },
+    {
+      "kind": "blaster",
+      "name": "Blaster",
+      "description": "Unlocks a fast single projectile"
+    },
+    {
+      "kind": "taser",
+      "name": "Taser",
+      "description": "Unlocks a close-range taser burst"
+    },
+    {
+      "kind": "knifeFan",
+      "name": "Knife Fan",
+      "description": "Unlocks five knives in a cone"
+    },
+    {
+      "kind": "molotov",
+      "name": "Molotov",
+      "description": "Unlocks burning molotov patches behind you"
+    },
+    {
+      "kind": "nunchucks",
+      "name": "Nunchucks",
+      "description": "Unlocks circling nunchucks"
+    },
+    {
+      "kind": "rpg",
+      "name": "RPG",
+      "description": "Unlocks a slow heavy projectile"
+    }
+  ]
+}

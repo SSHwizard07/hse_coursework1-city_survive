@@ -1,55 +1,47 @@
-//
-//  GameViewController.swift
-//  pm
-//
-//  Created by User on 10/1/26.
-//
-
-import UIKit
 import SpriteKit
-import GameplayKit
+import UIKit
 
-class GameViewController: UIViewController {
+final class GameViewController: UIViewController {
+    override func loadView() {
+        view = SKView()
+    }
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        
-        // Load 'GameScene.sks' as a GKScene. This provides gameplay related content
-        // including entities and graphs.
-        if let scene = GKScene(fileNamed: "GameScene") {
-            
-            // Get the SKScene from the loaded GKScene
-            if let sceneNode = scene.rootNode as! GameScene? {
-                
-                // Copy gameplay related content over to the scene
-                sceneNode.entities = scene.entities
-                sceneNode.graphs = scene.graphs
-                
-                // Set the scale mode to scale to fit the window
-                sceneNode.scaleMode = .aspectFill
-                
-                // Present the scene
-                if let view = self.view as! SKView? {
-                    view.presentScene(sceneNode)
-                    
-                    view.ignoresSiblingOrder = true
-                    
-                    view.showsFPS = true
-                    view.showsNodeCount = true
-                }
-            }
+
+        guard let view = view as? SKView else { return }
+
+        let arguments = ProcessInfo.processInfo.arguments
+        let scene: SKScene = arguments.contains("UITestStartInGame")
+            ? GameScene(size: view.bounds.size)
+            : MenuScene(size: view.bounds.size)
+        scene.scaleMode = .resizeFill
+        view.presentScene(scene)
+
+        view.ignoresSiblingOrder = true
+        #if DEBUG
+        view.showsFPS = true
+        view.showsNodeCount = true
+        #endif
+        view.preferredFramesPerSecond = 60
+    }
+
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+
+        guard let view = view as? SKView,
+              let scene = view.scene else { return }
+
+        if scene.size != view.bounds.size {
+            scene.size = view.bounds.size
         }
     }
 
     override var supportedInterfaceOrientations: UIInterfaceOrientationMask {
-        if UIDevice.current.userInterfaceIdiom == .phone {
-            return .allButUpsideDown
-        } else {
-            return .all
-        }
+        UIDevice.current.userInterfaceIdiom == .phone ? .allButUpsideDown : .all
     }
 
     override var prefersStatusBarHidden: Bool {
-        return true
+        true
     }
 }
